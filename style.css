@@ -69,3 +69,99 @@ a:focus-visible {
   outline: 2px solid currentColor;
   outline-offset: 3px;
 }
+
+.home main {
+  max-inline-size: 32rem;
+  padding-block: clamp(3rem, 10vw, 7rem);
+}
+
+.home header {
+  padding-block-end: 0;
+  border: 0;
+}
+
+.home-mark {
+  display: block;
+  margin-block-end: 1.75rem;
+}
+
+.home h1 {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.home .home-tagline {
+  margin-block: 0.6rem 1.25rem;
+  color: #163a2e;
+  font-size: clamp(1.75rem, 5vw, 2.5rem);
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.home .home-intro {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.home-documents {
+  margin-block-start: 3rem;
+}
+
+.home-documents h2 {
+  margin-block-end: 0.5rem;
+  color: #475d54;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.home-documents ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.home-documents li {
+  margin: 0;
+  border-block-end: 1px solid #d9e4dc;
+}
+
+.home-documents a {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-block-size: 3.5rem;
+  color: #163a2e;
+  text-decoration: none;
+}
+
+.home svg {
+  flex: none;
+}
+
+.home-documents a svg {
+  color: #366b57;
+}
+
+.home-chevron {
+  margin-inline-start: auto;
+}
+
+.home-documents a:hover span,
+.home-github:hover span {
+  text-decoration: underline;
+}
+
+.home footer {
+  margin-block-start: 2.5rem;
+}
+
+.home-github {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-block-size: 2.75rem;
+  color: #366b57;
+  font-weight: 500;
+  text-decoration: none;
+}
