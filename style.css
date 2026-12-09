@@ -172,3 +172,38 @@ a.site-brand:hover span {
 .back-link svg {
   flex: none;
 }
+
+.document main > section {
+  margin-block-start: 3rem;
+  padding-inline-start: 1.5rem;
+}
+
+.document main > section h2 {
+  position: relative;
+  margin-block-end: 1rem;
+}
+
+.document main > section h2::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: -1.5rem;
+  inset-block-start: 0.72em;
+  inline-size: 0.55rem;
+  block-size: 0.55rem;
+  transform: translateY(-50%);
+  border-radius: 2px;
+  background: #77a28a;
+}
+
+.document main > section p:last-child,
+.document main > section ul:last-child {
+  margin-block-end: 0;
+}
+
+.document-note {
+  margin-block: 3rem 0;
+  padding-block-start: 1.25rem;
+  border-block-start: 1px solid #d9e4dc;
+  color: #475d54;
+  font-size: 0.9rem;
+}
