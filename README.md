@@ -3,12 +3,12 @@
 AkiPlayLab の公式サイトと共通ドキュメントを管理するリポジトリです。
 
 - [公式サイト](https://akiplaylab.github.io/)
-- [共通開発原則](https://akiplaylab.github.io/principles/)（[原本](principles/index.html)）
+- [制作方針](https://akiplaylab.github.io/principles/)（[原本](principles/index.html)）
 - [プライバシーポリシー](https://akiplaylab.github.io/privacy/)（[原本](privacy/index.html)）
 
 ## 構成
 
-静的 HTML と共通 CSS のみで構成し、GitHub Pages の標準機能で公開します。各文書の HTML を原本とし、公開用の別文書を管理しません。独自のビルド処理、JavaScript、外部ライブラリ、アクセス解析タグは使用しません。
+静的 HTML・共通 CSS・共通 SVG のみで構成し、GitHub Pages の標準機能で公開します。各文書の HTML を原本とし、公開用の別文書を管理しません。独自のビルド処理、JavaScript、外部ライブラリ、アクセス解析タグは使用しません。
 
 ## 更新
 
